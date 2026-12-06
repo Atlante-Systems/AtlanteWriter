@@ -1,0 +1,20 @@
+[package]
+name = "revision-bible"
+version = "0.1.0"
+description = "A local-first manuscript revision tool for writers"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "revision_bible_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
