@@ -10,6 +10,7 @@ node_modules
 dist
 dist-ssr
 *.local
+*.tsbuildinfo
 
 # Editor
 .vscode/*
@@ -20,3 +21,6 @@ dist-ssr
 # Tauri / Rust
 /src-tauri/target/
 /src-tauri/gen/
+
+# Packaged binaries
+/release/
